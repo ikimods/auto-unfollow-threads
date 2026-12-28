@@ -43,7 +43,7 @@ Semua ada di bagian `CONFIG` di awal `unfoll-threads.js`. Simpan file, lalu jala
 Contoh `WHITELIST` (tanpa `@`, huruf sama persis dengan username):
 
 ```js
-WHITELIST: ['ciptosquare', 'sammyleonata'],
+WHITELIST: ['aidanmirza', 'jakarta.keras'],
 ```
 
 ## File yang dibuat bot
